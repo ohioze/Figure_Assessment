@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: nginx:current
+        image: nginx:stable
         ports:
         - containerPort: 80
         resources:
